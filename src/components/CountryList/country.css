@@ -1,0 +1,82 @@
+.country-list-container {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.country-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(14px);
+    padding: 22px;
+    border-radius: 20px;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.22);
+    animation: fadeCountry 0.6s ease;
+}
+
+.country-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.country-name {
+    color: #00ffd5;
+    font-size: 28px;
+}
+
+.country-buttons {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.country-card button {
+    background: #00ffd5;
+    color: black;
+}
+
+.country-card button:hover {
+    background: white;
+}
+
+@keyframes fadeCountry {
+    from {
+        opacity: 0;
+        transform: scale(0.96);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 768px) {
+    .country-name {
+        font-size: 24px;
+    }
+
+    .country-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .country-buttons {
+        width: 100%;
+        flex-direction: column;
+    }
+}
+
+
+@media (max-width: 480px) {
+    .country-card {
+        padding: 15px;
+    }
+
+    .country-name {
+        font-size: 20px;
+    }
+}
